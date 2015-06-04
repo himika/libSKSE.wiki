@@ -10,6 +10,8 @@ Visual Studio 2010 と Visual Studio 2013 では、デフォルトのインク�
 
 このようなエラーが出る場合があります。その場合はプロジェクトのインクルードディレクトリを適宜書き換えてください。
 
+![VC12 Project Property](wiki/images/vc12property.png)
+
 プロジェクトのプロパティから
 * **[構成プロパティ]** → **[VC++ ディレクトリ]** を選択
 * **インクルード ディレクトリ**を編集 `$(VC_IncludePath);$(WindowsSDK_IncludePath);$(Home)\include\libSKSE;`
